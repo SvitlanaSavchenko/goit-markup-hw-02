@@ -1,0 +1,13 @@
+.features-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.features-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 2%;
+  color: #434455;
+}
