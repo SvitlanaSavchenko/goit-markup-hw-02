@@ -37,7 +37,7 @@ address {
   font-weight: 700;
   font-style: Bold;
   font-size: 36px;
-  line-height: 40px;
+  line-height: 1.11;
   text-align: center;
   color: #2e2f42;
 }
@@ -50,9 +50,10 @@ address {
   font-family: Raleway;
   font-weight: 700;
   font-size: 18px;
-  line-height: 24px;
+  line-height: 1.33;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  color: #2e2f42;
 }
 
 .btn {
